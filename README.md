@@ -11,6 +11,14 @@
 - 🌐 Training in network administration (Cisco NetAcad, Packet Tracer)
 - 📍 Brest, France
 - 🔭 Off screen: sport, astronomy and photography
+<table align="center">
+  <tr>
+    <td align="center"><img width="120" alt="Mural" src="https://github.com/user-attachments/assets/c594899a-df04-4510-afa4-bcfbef8e96bd" /><br><sub>Solar eclipse</sub></td>
+    <td align="center"><img width="120" alt="Moon" src="https://github.com/user-attachments/assets/614d9ea0-b0b4-45ea-9d4a-59e656892770" /><br><sub>Moon</sub></td>
+    <td align="center"><img width="120" alt="Orion" src="https://github.com/user-attachments/assets/bc935f6d-0c66-4c16-92a6-859c727e0fd1" /><br><sub>Orion</sub></td>
+    <td align="center"><img width="120" alt="Jupiter" src="https://github.com/user-attachments/assets/bd4bf3f6-29fc-4e1b-9567-6501b123de96" /><br><sub>Jupiter</sub></td>
+  </tr>
+</table>
 
 ## 🛠️ Languages and tools
 
@@ -26,20 +34,14 @@
 - Network labs in Packet Tracer (diagrams, addressing, commands), publishing soon
 - Cisco NetAcad training
 
-## 🔭 My photos
-<table align="center">
-  <tr>
-    <td align="center"><img width="120" alt="Mural" src="https://github.com/user-attachments/assets/c594899a-df04-4510-afa4-bcfbef8e96bd" /><br><sub>Mural</sub></td>
-    <td align="center"><img width="120" alt="Moon" src="https://github.com/user-attachments/assets/614d9ea0-b0b4-45ea-9d4a-59e656892770" /><br><sub>Moon</sub></td>
-    <td align="center"><img width="120" alt="Orion" src="https://github.com/user-attachments/assets/bc935f6d-0c66-4c16-92a6-859c727e0fd1" /><br><sub>Orion</sub></td>
-    <td align="center"><img width="120" alt="Jupiter" src="https://github.com/user-attachments/assets/bd4bf3f6-29fc-4e1b-9567-6501b123de96" /><br><sub>Jupiter</sub></td>
-  </tr>
-</table>
-
 ## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandre-turpin-69a901294)
 
+Thanks to [@Vincent-PERON](https://github.com/Vincent-PERON) for the inspiration 🙏
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=100&section=footer" alt="Footer" />
 </p>
+
+
